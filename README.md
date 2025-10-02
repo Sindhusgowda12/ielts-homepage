@@ -22,7 +22,3 @@ npm run dev
 - Simple, neutral color palette with a strong accent for CTAs so the UI looks professional and clean.
 - No heavy CSS framework was used to keep the code readable and easy to customize.
 
-## Deliverables
-- Replace the placeholder text, logos and contact information with real content when preparing for submission.
-- Add images and assets as needed inside the `public/` folder or replace the banner in `Hero.jsx`.
-
